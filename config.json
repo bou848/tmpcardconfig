@@ -1,16 +1,16 @@
 {
-  "minVersionCode": 80,
+  "minVersionCode": 81,
   "retiredVersionCodes": [
     77,
     78
   ],
-  "latestVersionCode": 81,
-  "latestVersionName": "0.0.81",
-  "prevVersionCode": 80,
-  "prevVersionName": "0.0.80",
-  "releaseTime": "2026-12-19T02:09:30Z",
-  "downloadUrl": "https://github.com/bou848/tmpcardconfig/releases/download/v0.0.81/TMPCard-0.0.81.apk",
-  "releaseNotes": "更新弹窗显示当前/新版本号；配置请求防缓存加固；下载支持多源兜底，失败提示不再暴露下载来源。",
+  "latestVersionCode": 82,
+  "latestVersionName": "0.0.82",
+  "prevVersionCode": 81,
+  "prevVersionName": "0.0.81",
+  "releaseTime": "2026-12-19T03:29:35Z",
+  "downloadUrl": "https://github.com/bou848/tmpcardconfig/releases/download/v0.0.82/TMPCard-0.0.82.apk",
+  "releaseNotes": "在线状态接入国内自建后端 evmapi 代理 Trucky v3（服务器/国家城市），代理失败回退直连 v3 再走兜底；玩家资料代理优先、官方直连回退；档案页补充历史里程、今日里程、上次在线。",
   "forceUpdate": true,
   "notice": "本版本已停运，请更新到最新版本。",
   "ets2Version": "",
@@ -402,6 +402,11 @@
     {
       "code": 81,
       "name": "0.0.81",
+      "uploaded": true
+    },
+    {
+      "code": 82,
+      "name": "0.0.82",
       "uploaded": true
     }
   ],
