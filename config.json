@@ -1,19 +1,24 @@
 {
   "minVersionCode": 74,
   "retiredVersionCodes": [],
-  "latestVersionCode": 75,
-  "latestVersionName": "0.0.75",
-  "prevVersionCode": 74,
-  "prevVersionName": "0.0.74",
-  "releaseTime": "2026-12-19T00:54:39Z",
-  "downloadUrl": "https://github.com/bou848/tmpcardconfig/releases/download/v0.0.75/TMPCard-0.0.75.apk",
-  "releaseNotes": "下载进度条改为渐变样式并显示百分比；自动更新链路优化。",
+  "latestVersionCode": 76,
+  "latestVersionName": "0.0.76",
+  "prevVersionCode": 75,
+  "prevVersionName": "0.0.75",
+  "releaseTime": "2026-12-19T01:29:19Z",
+  "downloadUrl": "https://github.com/bou848/tmpcardconfig/releases/download/v0.0.76/TMPCard-0.0.76.apk",
+  "releaseNotes": "更新弹窗改为可选更新（更新新版本 / 继续使用旧版本）；下载进度条在无文件大小时显示已下载大小。",
   "forceUpdate": true,
   "notice": "本版本已停运，请更新到最新版本。",
   "ets2Version": "",
   "atsVersion": "",
   "compatible": null,
   "versions": [
+    {
+      "code": 76,
+      "name": "0.0.76",
+      "uploaded": true
+    },
     {
       "code": 75,
       "name": "0.0.75",
