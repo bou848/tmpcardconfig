@@ -1,16 +1,16 @@
 {
-  "minVersionCode": 79,
+  "minVersionCode": 80,
   "retiredVersionCodes": [
     77,
     78
   ],
-  "latestVersionCode": 80,
-  "latestVersionName": "0.0.80",
-  "prevVersionCode": 79,
-  "prevVersionName": "0.0.79",
-  "releaseTime": "2026-12-19T01:55:00Z",
-  "downloadUrl": "https://github.com/bou848/tmpcardconfig/releases/download/v0.0.80/TMPCard-0.0.80.apk",
-  "releaseNotes": "首页（平台选择页）底部直接显示当前版本号，无需进入二级页查看。",
+  "latestVersionCode": 81,
+  "latestVersionName": "0.0.81",
+  "prevVersionCode": 80,
+  "prevVersionName": "0.0.80",
+  "releaseTime": "2026-12-19T02:09:30Z",
+  "downloadUrl": "https://github.com/bou848/tmpcardconfig/releases/download/v0.0.81/TMPCard-0.0.81.apk",
+  "releaseNotes": "更新弹窗显示当前版本/新版本号；配置请求加防缓存加固，避免命中 CDN 旧配置导致不弹更新。",
   "forceUpdate": true,
   "notice": "本版本已停运，请更新到最新版本。",
   "ets2Version": "",
@@ -397,6 +397,11 @@
     {
       "code": 80,
       "name": "0.0.80",
+      "uploaded": true
+    },
+    {
+      "code": 81,
+      "name": "0.0.81",
       "uploaded": true
     }
   ]
