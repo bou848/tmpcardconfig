@@ -1,16 +1,16 @@
 {
-  "minVersionCode": 87,
+  "minVersionCode": 88,
   "retiredVersionCodes": [
     77,
     78
   ],
-  "latestVersionCode": 88,
-  "latestVersionName": "0.0.88",
-  "prevVersionCode": 87,
-  "prevVersionName": "0.0.87",
-  "releaseTime": "2026-12-19T06:01:57Z",
-  "downloadUrl": "https://github.com/bou848/tmpcardconfig/releases/download/v0.0.88/TMPCard-0.0.88.apk",
-  "releaseNotes": "下载链路加固：临时文件下载、大小/包名/版本号校验、校验通过后原子替换安装；低于最低版本(87)的旧版全部停运拦截，仅可更新或退出。",
+  "latestVersionCode": 90,
+  "latestVersionName": "0.0.90",
+  "prevVersionCode": 88,
+  "prevVersionName": "0.0.88",
+  "releaseTime": "2026-12-19T06:24:23Z",
+  "downloadUrl": "https://github.com/bou848/tmpcardconfig/releases/download/v0.0.90/TMPCard-0.0.90.apk",
+  "releaseNotes": "交通页：补译漏译城市、国家与城市分行标注、防城市位错显国家；导出资料卡补历史里程/今日里程/上次在线，离线不导出在线位置，基本信息重排；上次在线改为相对时长（今天/N天前/M个月零D天前/Y年零M个月前）；下载包完整性校验补强。",
   "forceUpdate": true,
   "notice": "本版本已停运，请更新到最新版本。",
   "ets2Version": "",
@@ -439,9 +439,14 @@
       "code": 88,
       "name": "0.0.88",
       "uploaded": true
+    },
+    {
+      "code": 90,
+      "name": "0.0.90",
+      "uploaded": true
     }
   ],
   "mirrorUrls": [
-    "https://gh-proxy.com/https://github.com/bou848/tmpcardconfig/releases/download/v0.0.88/TMPCard-0.0.88.apk"
+    "https://gh-proxy.com/https://github.com/bou848/tmpcardconfig/releases/download/v0.0.90/TMPCard-0.0.90.apk"
   ]
 }
