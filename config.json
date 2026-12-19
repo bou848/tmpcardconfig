@@ -4,13 +4,13 @@
     77,
     78
   ],
-  "latestVersionCode": 86,
-  "latestVersionName": "0.0.86",
-  "prevVersionCode": 84,
-  "prevVersionName": "0.0.84",
-  "releaseTime": "2026-12-19T05:30:31Z",
-  "downloadUrl": "https://github.com/bou848/tmpcardconfig/releases/download/v0.0.86/TMPCard-0.0.86.apk",
-  "releaseNotes": "里程榜三档：总里程 / 今日里程 / 昨日里程，均按输入 TMP ID 查询本人；条目显示排名、名字、ID、公里数；今日里程两小时本地缓存；昨日里程为本地个人快照按天轮转；输入框清空复位、一键清空。",
+  "latestVersionCode": 87,
+  "latestVersionName": "0.0.87",
+  "prevVersionCode": 86,
+  "prevVersionName": "0.0.86",
+  "releaseTime": "2026-12-19T05:40:27Z",
+  "downloadUrl": "https://github.com/bou848/tmpcardconfig/releases/download/v0.0.87/TMPCard-0.0.87.apk",
+  "releaseNotes": "里程只算欧卡(ETS2)不含美卡(ATS)：档案页历史/今日里程取欧卡字段，里程榜用欧卡里程覆盖合计；今日无里程记录时显示空状态、不再误报网络错误并弹出重试。",
   "forceUpdate": true,
   "notice": "本版本已停运，请更新到最新版本。",
   "ets2Version": "",
@@ -429,9 +429,14 @@
       "code": 86,
       "name": "0.0.86",
       "uploaded": true
+    },
+    {
+      "code": 87,
+      "name": "0.0.87",
+      "uploaded": true
     }
   ],
   "mirrorUrls": [
-    "https://gh-proxy.com/https://github.com/bou848/tmpcardconfig/releases/download/v0.0.86/TMPCard-0.0.86.apk"
+    "https://gh-proxy.com/https://github.com/bou848/tmpcardconfig/releases/download/v0.0.87/TMPCard-0.0.87.apk"
   ]
 }
