@@ -10,7 +10,7 @@
   "prevVersionName": "0.0.80",
   "releaseTime": "2026-12-19T02:09:30Z",
   "downloadUrl": "https://github.com/bou848/tmpcardconfig/releases/download/v0.0.81/TMPCard-0.0.81.apk",
-  "releaseNotes": "更新弹窗显示当前版本/新版本号；配置请求加防缓存加固，避免命中 CDN 旧配置导致不弹更新。",
+  "releaseNotes": "更新弹窗显示当前/新版本号；配置请求防缓存加固；下载支持多源兜底，失败提示不再暴露下载来源。",
   "forceUpdate": true,
   "notice": "本版本已停运，请更新到最新版本。",
   "ets2Version": "",
@@ -404,5 +404,6 @@
       "name": "0.0.81",
       "uploaded": true
     }
-  ]
+  ],
+  "mirrorUrls": []
 }
