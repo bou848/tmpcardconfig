@@ -1,16 +1,16 @@
 {
-  "minVersionCode": 82,
+  "minVersionCode": 83,
   "retiredVersionCodes": [
     77,
     78
   ],
-  "latestVersionCode": 83,
-  "latestVersionName": "0.0.83",
-  "prevVersionCode": 82,
-  "prevVersionName": "0.0.82",
-  "releaseTime": "2026-12-19T04:23:18Z",
-  "downloadUrl": "https://github.com/bou848/tmpcardconfig/releases/download/v0.0.83/TMPCard-0.0.83.apk",
-  "releaseNotes": "服务器页新增热门交通（S1/P 服路况）与里程排行榜（总里程/今日里程，可查本人排名）；玩家档案页新增今日足迹轨迹列表；车队横幅完整显示不再裁切。",
+  "latestVersionCode": 84,
+  "latestVersionName": "0.0.84",
+  "prevVersionCode": 83,
+  "prevVersionName": "0.0.83",
+  "releaseTime": "2026-12-19T04:41:46Z",
+  "downloadUrl": "https://github.com/bou848/tmpcardconfig/releases/download/v0.0.84/TMPCard-0.0.84.apk",
+  "releaseNotes": "延续 0.0.83 内容：热门交通、里程榜、今日足迹、车队横幅完整显示；更新下载增加代理镜像兜底。",
   "forceUpdate": true,
   "notice": "本版本已停运，请更新到最新版本。",
   "ets2Version": "",
@@ -413,9 +413,14 @@
       "code": 83,
       "name": "0.0.83",
       "uploaded": true
+    },
+    {
+      "code": 84,
+      "name": "0.0.84",
+      "uploaded": true
     }
   ],
   "mirrorUrls": [
-    "https://gh-proxy.com/https://github.com/bou848/tmpcardconfig/releases/download/v0.0.83/TMPCard-0.0.83.apk"
+    "https://gh-proxy.com/https://github.com/bou848/tmpcardconfig/releases/download/v0.0.84/TMPCard-0.0.84.apk"
   ]
 }
