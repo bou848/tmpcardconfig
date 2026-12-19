@@ -1,10 +1,10 @@
 {
-  "minVersionCode": 72,
+  "minVersionCode": 73,
   "retiredVersionCodes": [],
-  "latestVersionCode": 73,
-  "latestVersionName": "0.0.73",
-  "downloadUrl": "https://github.com/bou848/tmpcardconfig/releases/download/v0.0.73/TMPCard-v0.0.73.apk",
-  "releaseNotes": "App 内检测更新、下载安装；在线状态双源交叉补位。",
+  "latestVersionCode": 74,
+  "latestVersionName": "0.0.74",
+  "downloadUrl": "https://github.com/bou848/tmpcardconfig/releases/download/v0.0.74/TMPCard-v0.0.74.apk",
+  "releaseNotes": "自动更新测试版本：验证 App 内检测更新、下载与安装。",
   "forceUpdate": true,
   "notice": "本版本已停运，请更新到最新版本。"
 }
