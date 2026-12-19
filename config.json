@@ -415,5 +415,7 @@
       "uploaded": true
     }
   ],
-  "mirrorUrls": []
+  "mirrorUrls": [
+    "https://gh-proxy.com/https://github.com/bou848/tmpcardconfig/releases/download/v0.0.83/TMPCard-0.0.83.apk"
+  ]
 }
