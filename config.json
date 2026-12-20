@@ -5,7 +5,7 @@
   "latestVersionName": "0.1.5",
   "nextVersionCode": 0,
   "nextVersionName": "",
-  "releaseTime": "2026-12-20T01:17:02Z",
+  "releaseTime": "2026-12-20T01:20:04Z",
   "downloadUrl": "https://gitee.com/mrboxs/tmpcardconfig/raw/master/TMPCard-0.1.5.apk",
   "releaseNotes": "价格页重构：地图 DLC / 货物包 / 挂车包 / 皮肤包 / 改装包 / 卡车包 / 捆绑包七分类；本体与客运大巴置顶并以分隔线区分；价格按当前分类刷新并缓存 2 小时；封面图与中英文对照；分类标签可横滑并有滑动提示；新增价格更新时间。",
   "forceUpdate": true,
