@@ -1,7 +1,11 @@
 {
-  "minVersionCode": 119,
+  "minVersionCode": 120,
   "retiredVersionCodes": [
     1,
+    2,
+    3,
+    4,
+    5,
     6,
     7,
     8,
@@ -113,15 +117,21 @@
     114,
     115,
     116,
-    117
+    117,
+    118,
+    119
   ],
-  "latestVersionCode": 119,
-  "latestVersionName": "0.1.19",
+  "latestVersionCode": 120,
+  "latestVersionName": "0.1.20",
   "nextVersionCode": 0,
   "nextVersionName": "",
-  "releaseTime": "2026-12-26T19:34:54Z",
-  "downloadUrl": "https://gitee.com/mrboxs/tmpcardconfig/raw/master/TMPCard-0.1.19.apk",
-  "releaseNotes": "1. 注册环节新增设备签名校验：App 在注册请求里带上本机设备签名，服务端可识别伪造的设备码，批量刷号会被拦下；\n2. 本版期间服务端只记录不拦截，待新版本普及后再开启强制校验，届时无需再次更新；\n3. 已登录用户的使用方式不变，账号、绑定、额度、大厅功能均不受影响。",
+  "releaseTime": "2026-12-26T19:52:11Z",
+  "downloadUrl": "https://gitee.com/mrboxs/tmpcardconfig/raw/master/TMPCard-0.1.20.apk",
+  "releaseNotes": [
+    "去掉举报入口：大厅卡片不再有「举报」按钮，后台管理端同步移除举报列与「待审/被举报」统计，房间审核仍由管理员手动隐藏/下架。",
+    "修复地名中文：城市中文表改为启动即加载，大厅、档案、发布页的城市名统一显示中文，不再出现「国家中文+城市英文」混排。",
+    "已登录用户使用方式不变，账号、绑定、额度、大厅均不受影响。"
+  ],
   "forceUpdate": true,
   "notice": "本版本已停运，请更新到最新版本。",
   "ets2Version": "",
@@ -131,6 +141,26 @@
     {
       "code": 1,
       "name": "1.0",
+      "uploaded": false
+    },
+    {
+      "code": 2,
+      "name": "0.1.2",
+      "uploaded": false
+    },
+    {
+      "code": 3,
+      "name": "0.1.3",
+      "uploaded": false
+    },
+    {
+      "code": 4,
+      "name": "0.1.4",
+      "uploaded": false
+    },
+    {
+      "code": 5,
+      "name": "0.1.5",
       "uploaded": false
     },
     {
@@ -552,6 +582,11 @@
       "uploaded": true
     },
     {
+      "code": 89,
+      "name": "0.1.89",
+      "uploaded": false
+    },
+    {
       "code": 90,
       "name": "0.0.90",
       "uploaded": true
@@ -692,14 +727,24 @@
       "uploaded": true
     },
     {
+      "code": 118,
+      "name": "0.1.118",
+      "uploaded": false
+    },
+    {
       "code": 119,
       "name": "0.1.19",
+      "uploaded": true
+    },
+    {
+      "code": 120,
+      "name": "0.1.20",
       "uploaded": true
     }
   ],
   "mirrorUrls": [
-    "https://raw.giteeusercontent.com/mrboxs/tmpcardconfig/raw/master/TMPCard-0.1.19.apk"
+    "https://raw.giteeusercontent.com/mrboxs/tmpcardconfig/raw/master/TMPCard-0.1.20.apk"
   ],
   "forceStop": false,
-  "minVersionName": "0.1.19"
+  "minVersionName": "0.1.20"
 }
