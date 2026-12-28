@@ -1,5 +1,5 @@
 {
-  "minVersionCode": 120,
+  "minVersionCode": 121,
   "retiredVersionCodes": [
     1,
     2,
@@ -119,21 +119,18 @@
     116,
     117,
     118,
-    119
+    119,
+    120
   ],
-  "latestVersionCode": 120,
-  "latestVersionName": "0.1.20",
+  "latestVersionCode": 121,
+  "latestVersionName": "0.1.21",
   "nextVersionCode": 0,
   "nextVersionName": "",
-  "releaseTime": "2026-12-26T19:52:11Z",
-  "downloadUrl": "https://gitee.com/mrboxs/tmpcardconfig/raw/master/TMPCard-0.1.20.apk",
-  "releaseNotes": [
-    "去掉举报入口：大厅卡片不再有「举报」按钮，后台管理端同步移除举报列与「待审/被举报」统计，房间审核仍由管理员手动隐藏/下架。",
-    "修复地名中文：城市中文表改为启动即加载，大厅、档案、发布页的城市名统一显示中文，不再出现「国家中文+城市英文」混排。",
-    "已登录用户使用方式不变，账号、绑定、额度、大厅均不受影响。"
-  ],
+  "releaseTime": "2026-12-28T15:06:08Z",
+  "downloadUrl": "https://gitee.com/mrboxs/tmpcardconfig/raw/master/TMPCard-0.1.21.apk",
+  "releaseNotes": "1. 新增「开房 / 集结大厅」第四格「邀请函」：玩家手填服务器、起点（国家/城市/货场）、主+备用联系方、联系群、开始/准备/出发/结束四段时间，提交进后台审核，通过后所有玩家可见并可报名（只显示报名人数，不显示报名人），结束时间到自动从大厅撤下并删除；被驳回时 App 内直接显示状态与理由。\n2. 全 App 时间/时长字段统一改为自绘滚轮浮窗（开房集合时间、邀请函开始/出发/结束、准备时长单选），不再手打时间。\n3. 邀请函提交前新增核对浮窗：逐行列出刚填内容并点出缺漏项，确认无误才提交。\n4. 我的邀请页 5 秒自动刷新，审核结果一变即弹提示；大厅邀请格 15 秒静默刷新，驳回提示会自动更新。\n5. 修复联系方选了 YY/KOOK 但没填号码时卡片出现「YY null」的问题；空字段整行隐藏。",
   "forceUpdate": true,
-  "notice": "本版本已停运，请更新到最新版本。",
+  "notice": "旧版本已全部停运，请更新到 0.1.21 才能继续使用。",
   "ets2Version": "",
   "atsVersion": "",
   "compatible": null,
@@ -740,11 +737,16 @@
       "code": 120,
       "name": "0.1.20",
       "uploaded": true
+    },
+    {
+      "code": 121,
+      "name": "0.1.21",
+      "uploaded": true
     }
   ],
   "mirrorUrls": [
-    "https://raw.giteeusercontent.com/mrboxs/tmpcardconfig/raw/master/TMPCard-0.1.20.apk"
+    "https://raw.giteeusercontent.com/mrboxs/tmpcardconfig/raw/master/TMPCard-0.1.21.apk"
   ],
-  "forceStop": false,
-  "minVersionName": "0.1.20"
+  "forceStop": true,
+  "minVersionName": "0.1.21"
 }
